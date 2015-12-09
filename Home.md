@@ -11,6 +11,9 @@ Given that Koala is designed to be as readable as possible, the api references a
 * Video
 * Videos
 
+###variableName
+variableName can be substituted with this, these, those, them, which will make a connection to the previously referenced object
+
 ##APIs
 ### Load the *DataType* found in *"path"*,
 loads into the program the resource. Path should be enclosed in quotes
@@ -33,5 +36,4 @@ will create a new reference to a datatype with the previous values
 writes the given variable to a file at the specified path
 
 
-###variableName
-variableName can be substituted with this, these, those, them, which will make reference to the previously reference object
+
