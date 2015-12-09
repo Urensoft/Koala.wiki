@@ -23,3 +23,15 @@ prints out the property of a variable to the console.
 
 ###With *variableName*,
 sets up a given variable with reference for the next sentence to execute.
+
+##Get the *Values* which are: *Qualifier*,
+
+##put *variableName* into a new *datatype*,
+will create a new reference to a datatype with the previous values
+
+##Save *variableName* to *"path"*,
+writes the given variable to a file at the specified path
+
+
+##variableName
+variableName can be substituted with this, these, those, them, which will make reference to the previously reference object
