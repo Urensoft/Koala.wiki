@@ -6,11 +6,20 @@ Given that Koala is designed to be as readable as possible, the api references a
 ##DataTypes
 
 * File
-* Image
-* Images
+* Image  - a single image datatype
+* Images - a set of Image datatypes
 * Video
 * Videos
 
 
-## Load the *DataType* found in *path*
-this will load into the program the resource.
+## Load the *DataType* found in *"path"*,
+loads into the program the resource. Path should be enclosed in quotes
+
+##Store this as *variableName*,
+variable name should contain only letters an numbers, other characters may cause problems when interpreting the program.
+
+##Print out *Property* of *variableName*,
+prints out the property of a variable to the console.
+
+##With *variableName*,
+sets up a given variable with reference for the next sentence to execute.
