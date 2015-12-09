@@ -11,15 +11,15 @@ Given that Koala is designed to be as readable as possible, the api references a
 * Video
 * Videos
 
-
-## Load the *DataType* found in *"path"*,
+##APIs
+### Load the *DataType* found in *"path"*,
 loads into the program the resource. Path should be enclosed in quotes
 
-##Store this as *variableName*,
+###Store this as *variableName*,
 variable name should contain only letters an numbers, other characters may cause problems when interpreting the program.
 
-##Print out *Property* of *variableName*,
+###Print out *Property* of *variableName*,
 prints out the property of a variable to the console.
 
-##With *variableName*,
+###With *variableName*,
 sets up a given variable with reference for the next sentence to execute.
